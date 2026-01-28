@@ -6,7 +6,7 @@ import (
 	"os"
 	"reflect"
 
-	"github.com/sensepost/gowitness/internal/islazy"
+	"github.com/klumz33/gowitness/internal/islazy"
 	"github.com/sensepost/gowitness/pkg/models"
 )
 

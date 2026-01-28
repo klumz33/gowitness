@@ -8,8 +8,8 @@ import (
 	"os"
 	"sync"
 
+	"github.com/klumz33/gowitness/internal/islazy"
 	wappalyzer "github.com/projectdiscovery/wappalyzergo"
-	"github.com/sensepost/gowitness/internal/islazy"
 	"github.com/sensepost/gowitness/pkg/models"
 	"github.com/sensepost/gowitness/pkg/writers"
 )

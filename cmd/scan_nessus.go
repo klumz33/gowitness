@@ -3,8 +3,8 @@ package cmd
 import (
 	"errors"
 
-	"github.com/sensepost/gowitness/internal/ascii"
-	"github.com/sensepost/gowitness/internal/islazy"
+	"github.com/klumz33/gowitness/internal/ascii"
+	"github.com/klumz33/gowitness/internal/islazy"
 	"github.com/sensepost/gowitness/pkg/log"
 	"github.com/sensepost/gowitness/pkg/readers"
 	"github.com/spf13/cobra"

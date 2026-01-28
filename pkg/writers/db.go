@@ -3,7 +3,7 @@ package writers
 import (
 	"sync"
 
-	"github.com/sensepost/gowitness/internal/islazy"
+	"github.com/klumz33/gowitness/internal/islazy"
 	"github.com/sensepost/gowitness/pkg/database"
 	"github.com/sensepost/gowitness/pkg/log"
 	"github.com/sensepost/gowitness/pkg/models"

@@ -22,7 +22,7 @@ import (
 	"github.com/chromedp/cdproto/storage"
 	targetproto "github.com/chromedp/cdproto/target"
 	"github.com/chromedp/chromedp"
-	"github.com/sensepost/gowitness/internal/islazy"
+	"github.com/klumz33/gowitness/internal/islazy"
 	"github.com/sensepost/gowitness/pkg/imagehash"
 	"github.com/sensepost/gowitness/pkg/models"
 	"github.com/sensepost/gowitness/pkg/runner"

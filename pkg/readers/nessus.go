@@ -6,7 +6,7 @@ import (
 	"net"
 	"os"
 
-	"github.com/sensepost/gowitness/internal/islazy"
+	"github.com/klumz33/gowitness/internal/islazy"
 )
 
 // NessusReader is a Nessus file reader

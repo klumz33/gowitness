@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"github.com/sensepost/gowitness/internal/ascii"
+	"github.com/klumz33/gowitness/internal/ascii"
 	"github.com/sensepost/gowitness/web"
 	"github.com/spf13/cobra"
 )
